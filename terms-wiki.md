@@ -1,5 +1,5 @@
 ## Definition
-A [wiki](https://en.wikipedia.org/wiki/Wiki) that is dedicated to the formal management of terminology and that conforms to conventions defined by [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). Such wikis are used to publish glossaries, provide linkable terminology content for documentation, and support other sophisticated knowledge management tasks. They are documented on TOIP's Confluence wiki, [here](https://wiki.trustoverip.org/display/HOME/Terms+Wikis).
+A [wiki](https://en.wikipedia.org/wiki/Wiki) that is dedicated to the formal management of terminology and that conforms to conventions defined by [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). Such wikis are used to publish [glossaries](https://en.wikipedia.org/wiki/Glossary), provide linkable terminology content for documentation, and support other sophisticated knowledge management tasks. They are documented on TOIP's Confluence wiki, [here](https://wiki.trustoverip.org/display/HOME/Terms+Wikis).
 
 ## Criteria
 * Lives in a Github repo.
