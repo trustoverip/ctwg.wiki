@@ -1,5 +1,7 @@
 ## Definition
-A [wiki](https://en.wikipedia.org/wiki/Wiki) that is dedicated to the formal management of terminology within a [scope](scope) and that conforms to conventions defined by [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). Such wikis are used to publish [glossaries](https://en.wikipedia.org/wiki/Glossary), provide linkable terminology content for documentation, and support other sophisticated knowledge management tasks. They are documented on TOIP's Confluence wiki, [here](https://wiki.trustoverip.org/display/HOME/Terms+Wikis).
+A [wiki](https://en.wikipedia.org/wiki/Wiki) that is dedicated to the formal management of [terms](term) that are specific for (some purposes within) a [scope](scope) and that conforms to conventions defined by [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). 
+
+The [terminology](terminology) that is used within a scope consists of all these terms, as well as terms that are defined elsewhere. A scope would typically have a [glossary](glossary) that lists all terms in its terminology.
 
 ## Criteria
 * Intended as a source for terminology.
