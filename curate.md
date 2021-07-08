@@ -4,4 +4,8 @@ To evolve concept and term data in the direction of greater quality and richer c
 
 ![review process](https://github.com/trustoverip/concepts-and-terminology-wg/blob/master/docs/review-process.png)
 
-A practical method for establishing and maintaining terminology that is unambiguous and relevant for a given scope or purpose, and resolving related issues, can be found [here](https://www.researchgate.net/publication/352560909_On_Terminology_and_the_Resolution_of_Related_Issues).
+## Example
+* The [wiki in which this term is defined](https://github.com/trustoverip/ctwg-terms/wiki) is curated by the [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). 
+
+## Notes
+* A practical method for establishing and maintaining terminology that is unambiguous and relevant for a given scope or purpose, and resolving related issues, can be found [here](https://www.researchgate.net/publication/352560909_On_Terminology_and_the_Resolution_of_Related_Issues).
