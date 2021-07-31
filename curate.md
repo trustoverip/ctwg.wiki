@@ -2,7 +2,7 @@
 
 To evolve concept and term data in the direction of greater quality and richer content. Any [community of interest](https://en.wikipedia.org/wiki/Community_of_interest) or [community of practice](https://en.wikipedia.org/wiki/Community_of_practice) that uses [terms wikis](terms-wikis) is encouraged to design a curation process to best achieve its goals; it appoints one or more <var>curators</var> to lead that work. Curation happens in an iterative fashion, by repeated review and contribution. High-quality data is generally assigned a status like `accepted`, but it can always be reviewed, improved, and re-evaluated:
 
-![review process](https://github.com/trustoverip/concepts-and-terminology-wg/blob/master/docs/review-process.png)
+![review process](https://github.com/trustoverip/concepts-and-terminology-wg/blob/master/docs/review-process.png?raw=true)
 
 ## Example
 * The [wiki in which this term is defined](https://github.com/trustoverip/ctwg-terms/wiki) is curated by the [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). 
