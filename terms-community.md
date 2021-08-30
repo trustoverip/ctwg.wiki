@@ -14,4 +14,4 @@ A terms community typically consists of a [community of interest](https://en.wik
 
 ## Notes
 
-Governance of a terms community is out-of-scope for the ToIP [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). Each terms community must determine how to manage its own [terms wiki](https://github.com/trustoverip/ctwg-terms/wiki/terms-wiki) and publication of its own [glossar(ies)](https://github.com/trustoverip/ctwg-terms/wiki/glossary).
+Governance of a terms community is out-of-scope for the ToIP [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700) (CTWG). Even though CTWG provides the tooling, each terms community must determine how to manage its own [terms wiki](https://github.com/trustoverip/ctwg-terms/wiki/terms-wiki) and publication of its own [glossar(ies)](https://github.com/trustoverip/ctwg-terms/wiki/glossary).
