@@ -1,9 +1,9 @@
 ## Definition
-A [wiki](https://en.wikipedia.org/wiki/Wiki) that is dedicated to the formal management of [terms](term) that are specific for (some purposes within) a [scope](scope) and that conforms to conventions defined by [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). 
+A [wiki](https://en.wikipedia.org/wiki/Wiki) that is dedicated to the formal management of [terms](term) that are specific for (some purposes within) a [scope](scope) and that conforms to conventions defined by [ToIP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700). 
 
 The [terminology](terminology) that is used within a scope consists of all these terms, as well as terms that are defined elsewhere. A scope would typically have a [glossary](glossary) that lists all terms in its terminology.
 
-A terms wiki should be [curated](curate) by (designated representatives of) the [community of interest](https://en.wikipedia.org/wiki/Community_of_interest) or [community of practice](https://en.wikipedia.org/wiki/Community_of_practice) for whose purposes the [terms](term) are defined. 
+A terms wiki should be [curated](curate) by (designated representatives of) the [terms community](https://github.com/trustoverip/ctwg-terms/wiki/terms-community) for whose purposes the terms are defined. 
 
 ## Criteria
 * Intended as a source for [terminology](terminology).
