@@ -2,7 +2,7 @@
 
 A set of [parties](party) who choose to collaborate to realize a specific set of [objectives](objective), and realize that in order to realize them, they need a cohesive set of [terms](term) (a [terminology](terminology)) that each of these parties can rely on to be interpreted in the same way by all members of that community, and which they operationalize by [creating and maintaining](curate) this terminology. They do so by:
 
-- developing a set of [terms](term) that is specific to them, and help to realize their [objectives](objective)]. They can do this by creating and maintaining a [terms wiki](terms-wiki), and develop a [curation](curate) process for managing (changes in) the definitions of such terms.
+- developing a set of [terms](term) that is specific to them, and help to realize their [objectives](objective). They can do this by creating and maintaining a [terms wiki](terms-wiki), and develop a [curation](curate) process for managing (changes in) the definitions of such terms.
 - determining which [terms](term) they will be using within their scope in the meaning as [defined](definition) by others. 
 
 From this, they can create and (automatically) publish a [glossary](glossary) that contains all such terms (i.e. both defined by themselves as by others), which will be the authoritative register for terminology within the [scope](scope) of realizing the [objectives](objective) for this community.
