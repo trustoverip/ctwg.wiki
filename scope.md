@@ -14,5 +14,5 @@ Scopes are also used to define the content of a glossary; most glossaries consis
 
 Under the conventions defined by [Trust Over IP Foundation](https://trustoverip.org)'s [Concepts and Terminology Working Group](https://wiki.trustoverip.org/pages/viewpage.action?pageId=65700): 
 
-* a scope is identified by a tag of the form `#xxxx`, where `xxxx` is a short, lowercase abbreviation for a [sceop](scope) that is readily interpretable by TOIP members. Examples include `#ctwg`, `#toip`, or `#essiflab`.
+* a scope is identified by a tag of the form `#xxxx`, where `xxxx` is a short, lowercase abbreviation for a [scope](scope) that is readily interpretable by TOIP members. Examples include `#ctwg`, `#toip`, or `#essiflab`.
 * The [terminology](terminology) that is specific for scope `xxxx` is developed in a [terms wiki](terms-wiki) that lives at https://github.com/trustoverip/xxxx-terms/wiki/.
