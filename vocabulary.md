@@ -1,8 +1,8 @@
 ## Definition
-A **vocabulary** is the complete set of words and phrases that one or more people and/or organizations have at their disposal for reasoning and communicating about any topic. Since they are often interested in specific topics, [terminologies](terminology) may be subsets of their vocabularies.
+A **vocabulary** is the complete set of words and phrases that one or more [parties](party) have at their disposal for reasoning and communicating about any topic. Since they are often interested in specific topics, [terminologies](terminology) may be subsets of their vocabularies.
 
 ## Purpose
-In order for people (or organizations) to properly reason and/or communicate, they need a set of terms (and a [semantics](semantics) to provide their meanings).
+In order for [parties](party) to properly reason and/or communicate, they need a set of [terms](term) (and a [semantics](semantics) to provide their meanings).
 
 ## Criteria
 A **vocabulary** is the set of words and phrases (including [terms](term)) one or more [parties](party) use for reasoning and communicating about anything they like.
@@ -10,5 +10,6 @@ A **vocabulary** is the set of words and phrases (including [terms](term)) one o
 ## Examples
 - The set of words that you know is your vocabulary.
 - The set of words listed in an English dictionary is a vocabulary of the English language (of its authoring organization)
+
 ## Tags
 #ctwg #essiflab #essiflab-framework
