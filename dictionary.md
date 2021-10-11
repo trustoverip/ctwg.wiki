@@ -1,11 +1,11 @@
 ## Definition
 <!--REQUIRED--in 1-3 sentences that describe the concept to a layperson with reasonable accuracy.-->
-A Dictionary is an alphabetically sorted list of terms and explanations. Each term may have multiple such explanations, which come from different [scopes/contexts](scope).
+A Dictionary is an alphabetically sorted list of [terms](term), each of which has at least one explanation. Each term may have multiple such explanations, which come from different [scopes/contexts](scope). Note that a dictionary is not a [glossary](glossary), the difference being that a glossary lists the [terminology](terminology) of a single scope/context, whereas a dictionary contains terms from different scopes/contexts.
 
 The [terminology pattern](pattern-terminology) provides an overview of how this concept fits in with related concepts.
 
 ## Purpose
-<!--Describe why the concept is needed. What purposes does it serve? What can you do with it that you cannot do (as well) without it? What objectives does it help realize? Why is this conceptevant within its scope of definition?-->
+<!--Describe why the concept is needed. What purposes does it serve? What can you do with it that you cannot do (as well) without it? What objectives does it help realize? Why is this concept relevant within its scope of definition?-->
 A dictionary helps people to get introduced in the domain for which the dictionary is created. Usually, this is a larger domain e.g. of some language, or about computer security.
 
 ## Criteria
