@@ -8,4 +8,4 @@ A tag is a small alphanumeric string that is used to refer to and/or identify a 
 
 ## Notes
 
-The register of [terms wikis](terms-wiki) that is maintained https://wiki.trustoverip.org/display/HOME/Terms+Wikis shows the tags.
+The registry of [terms wikis](terms-wiki) that is maintained https://wiki.trustoverip.org/display/HOME/Terms+Wikis shows the tags.
