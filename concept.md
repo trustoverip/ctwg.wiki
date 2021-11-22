@@ -59,4 +59,3 @@ There is an important [distinction between concepts and the (multitude of) terms
 [^2]: For the difference between 'Concept' and 'Term', see https://simple.wikipedia.org/wiki/Concept.
 
 ## Tags
-#ctwg #essiflab #essiflab-framework
