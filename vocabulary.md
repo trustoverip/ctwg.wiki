@@ -12,4 +12,3 @@ A **vocabulary** is the set of words and phrases (including [terms](term)) one o
 - The set of words listed in an English dictionary is a vocabulary of the English language (of its authoring organization)
 
 ## Tags
-#ctwg #essiflab #essiflab-framework
