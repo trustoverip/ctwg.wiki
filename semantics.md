@@ -11,4 +11,3 @@ The ability to distinguish between (non)semantics helps us to better understand 
 A semantics is a mapping, in a specific [scope](scope), between (tangible) [terms](term) and (intangible) [concepts](concept) (their meaning, the ideas behind it).
 
 ## Tags
-#ctwg #essiflab #essiflab-framework
