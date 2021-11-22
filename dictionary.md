@@ -21,19 +21,4 @@ Examples include the [NIST Computer Security Resource Center](https://csrc.nist.
 - [Glossary](glossary) - this is a list of words with a single meaning, that serves more specific purposes than a dictionary.
 - [Vocabulary](https://en.wikipedia.org/wiki/Vocabulary) - this is a set of familiar words witin a particular/persons's language or field of expertise. A Dictionary can provide the various meanings of each such words.
 
-## Notes
-<!--This (optional) section is the place to put anything for which there is no other good place to put it.-->
-
-
-<!--
----
-## Footnotes
-
-[//]: # This (optional) section contains any footnotes that may have been specified in the text above.
-
-[^1]: the text for footnote [^1] goes here.
-
--->
-
 ## Tags
-#ctwg #essiflab #essiflab-framework
