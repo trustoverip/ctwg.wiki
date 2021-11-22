@@ -58,4 +58,3 @@ Note that the actual word or phrase you choose as the [term](term) name for a co
 The [Terminology Corpus](corpus) provides templates that help you do that, e.g. for [defining concepts](concept-file) and for [defining terms](term-file).
 
 ## Tags
-#ctwg #essiflab #essiflab-framework
