@@ -57,5 +57,3 @@ There is an important [distinction between concepts and the (multitude of) terms
 [^1]: WikiPedia has a concise [explanation of concepts](https://en.wikipedia.org/wiki/Concept). We use the term 'concept' as a [mental representation](https://en.wikipedia.org/wiki/Mental_representation).
 
 [^2]: For the difference between 'Concept' and 'Term', see https://simple.wikipedia.org/wiki/Concept.
-
-## Tags
