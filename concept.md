@@ -1,6 +1,6 @@
 ## Definition
 <!--REQUIRED--in 1-3 sentences that describe the concept to a layperson with reasonable accuracy.-->
-A concept tries to capture the idea behind a classification of entities[^1], allowing us to reason about everything in the class as if it were one thing. For example, the ideas ([mental representations](https://en.wikipedia.org/wiki/Mental_representation)) you have when processing the sentences "I can drink beer from a beer glass' and 'I can drink beer from a coffee mug' shows that the concepts that are behind 'beer glass' and 'coffee mug' differ. Note that in order to communicate about this idea, we also need a word or phrase (i.e., a term) that we can use to refer to (instances of) this idea.
+A concept tries to capture the idea that a [party](party@essiflab) has about a classification of entities[^1], allowing us to reason about everything in the class as if it were one thing. For example, the ideas ([mental representations](https://en.wikipedia.org/wiki/Mental_representation)) you have when processing the sentences "I can drink beer from a beer glass' and 'I can drink beer from a coffee mug' shows that the concepts that are behind 'beer glass' and 'coffee mug' differ. Note that in order to communicate about this idea, we also need a word or phrase (i.e., a term) that we can use to refer to (instances of) this idea.
 
 The [terminology pattern](https://essif-lab.github.io/framework/docs/terms/pattern-terminology) provides an overview of how this concept fits in with related concepts.
 
@@ -16,10 +16,6 @@ A (description/specification of a) Concept MUST be [intensionally defined](https
 * [Scope](scope) is related in several ways. First, there is (precisely, or at most one) Scope that governs the definition/specification of the Concept. Second, there may be (any number of) Scopes that use the Concept, i.e. within which Terms are defined that refer to the Concept
 
 * [Mental(or Conceptual) Model](pattern) is a collection of concepts, relations between such concepts, and constraint rules that (elements of) such concepts and relations must satisfy. Such [models](https://en.wikipedia.org/wiki/Conceptual_model) are used to help people know, understand, or simulate a subject the model represents.
-
-## Tags
-<!--Add hash tags here that allow us to group concepts in useful ways.-->
-* Terminology
 
 ## Notes
 There is an important [distinction between concepts and the (multitude of) terms](https://simple.wikipedia.org/wiki/Concept) (names, labels) that we need to be able to talk and reason (argue) about them. Please consider that
