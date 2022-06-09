@@ -18,4 +18,4 @@ A terms wiki should be [curated](curate) by (designated representatives of) the 
 * Is [curated](curate) by one or more members of a [community of interest](https://en.wikipedia.org/wiki/Community_of_interest) or [community of practice](https://en.wikipedia.org/wiki/Community_of_practice) of its [scope](scope).
 
 ## Concept examples
-* The wiki at https://github.com/trustoverip/ctwg-terms/wiki is a <var>terms wiki</var>.
+* The wiki at https://github.com/trustoverip/ctwg/wiki is a <var>terms wiki</var>.
