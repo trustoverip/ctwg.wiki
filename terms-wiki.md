@@ -15,7 +15,7 @@ A terms wiki should be [curated](curate) by (designated representatives of) the 
     * Versions page content as git commits the same way Github repo wikis do.
 * Describes one term+concept pair per wiki page, using a [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) document structure that conforms to the terms wiki term template.
 * Names each page using the value of the term it contains (the name of the wiki page for a term "asquidimous" would be "asquidimous").
-* Is [curated](curate) by one or more members of a [community of interest](https://en.wikipedia.org/wiki/Community_of_interest) or [community of practice](https://en.wikipedia.org/wiki/Community_of_practice) of its [scope](scope).
+* Is [curated](curate) by one or more members of a [terms-community](terms-community) that defines its [scope](scope).
 
 ## Concept examples
 * The wiki at https://github.com/trustoverip/ctwg/wiki is a <var>terms wiki</var>.
